@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Alegra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- Formulario principal de recolección de feedback -->
+        <form class="formulario">
+            <h2>Enviar Feedback</h2>
+
+            <!-- Campo opcional: identifica al usuario que envía el comentario -->
+            <div class="grupo">
+                <label for="nombre">Nombre (opcional)</label>
+                <input type="text" id="nombre" placeholder="Tu nombre">
+            </div>
+
+            <!-- Campo obligatorio: selección del producto Alegra evaluado -->
+            <div class="grupo">
+                <label for="producto">Producto</label>
+                <select id="producto">
+                    <option value="Alegra POS">Alegra POS</option>
+                    <option value="Alegra Contabilidad">Alegra Contabilidad</option>
+                    <option value="Alegra Nómina">Alegra Nómina</option>
+                </select>
+            </div>
+
+            <!-- Campo obligatorio: texto libre donde el usuario describe su experiencia -->
+            <div class="grupo">
+                <label for="comentario">Comentario</label>
+                <textarea id="comentario" placeholder="Escribe tu experiencia..."></textarea>
+            </div>
+
+            <!-- Botón que dispara el evento submit y el envío al backend -->
+            <button type="submit">Enviar Feedback</button>
+        </form>
+    </div>
+
+    <!-- Script que maneja el envío del formulario al Apps Script de Google -->
+    <script src="script.js"></script>
+</body>
+
+</html>
